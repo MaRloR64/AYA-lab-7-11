@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Новый профиль",
+    "Projects": [
+      {
+        "Path": "Laboratory_11_2.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\Client\\Client.csproj",
+        "Action": "StartWithoutDebugging"
+      }
+    ]
+  }
+]
